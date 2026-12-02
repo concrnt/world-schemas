@@ -15,6 +15,9 @@
                 ],
                 "additionalProperties": false
             }
+        },
+        "theme": {
+            "description": "リンク集ページに適用するテーマ"
         }
     },
     "required": [
